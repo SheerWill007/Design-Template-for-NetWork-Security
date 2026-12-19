@@ -19,16 +19,6 @@ export const navLinks = [
   { label: "Insights", href: "#insights" },
 ];
 
-export const marquee = [
-  "Enterprise Networking & SD-WAN",
-  "UI/UX & Dashboard Design",
-  "Full-Stack Web Development",
-  "Next-Gen Firewalls & Network Setup",
-  "Website Banners & Brand Graphics",
-  "Cloud Infrastructure & APIs",
-  "24/7 Managed IT Support",
-];
-
 export const about = {
   statement:
     "NetSec Infotech is a specialized technology consultancy delivering high-availability networking, creative UI/UX & marketing design, and robust full-stack software. We build resilient digital foundations and engaging visual experiences that drive sustainable business growth.",
@@ -181,19 +171,16 @@ export const insights = [
     category: "Networking",
     title: "Enterprise network infrastructure: designing high-availability ZTNA & SD-WAN topologies",
     read: "5 min read",
-    hue: "from-cyan-500/40 via-sky-500/20 to-transparent",
   },
   {
     category: "Design",
     title: "The psychology of modern dashboard design: enhancing data clarity & user engagement",
     read: "4 min read",
-    hue: "from-violet-500/40 via-indigo-500/20 to-transparent",
   },
   {
     category: "Development",
     title: "Full-stack web engineering: building multi-device responsive enterprise applications",
     read: "6 min read",
-    hue: "from-lime-400/30 via-emerald-500/20 to-transparent",
   },
 ];
 

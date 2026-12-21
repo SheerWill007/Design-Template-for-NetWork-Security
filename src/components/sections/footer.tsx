@@ -5,6 +5,7 @@ import { useState } from "react";
 import { navLinks, site } from "@/lib/content";
 import { scrollToTarget } from "@/lib/scroll";
 import { Frame, Label } from "../ui/blueprint";
+import { LogoMark } from "../logo";
 import { TextHoverEffect } from "../ui/text-hover-effect";
 
 const serviceLinks = ["Networking solutions", "UI/UX design", "Software development", "Cloud & DevOps", "24/7 managed IT"];
@@ -20,7 +21,10 @@ export function Footer() {
     <footer className="border-b border-line">
       <div className="grid md:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div className="flex flex-col justify-between border-b border-line md:border-b-0 md:border-r">
-          <p className="display px-5 py-8 text-3xl md:px-6 md:text-4xl">Networking, design &amp; development, built to scale</p>
+          <div className="px-5 py-8 md:px-6">
+            <LogoMark className="w-24 md:w-28" />
+            <p className="display mt-8 text-3xl md:text-4xl">Networking, design &amp; development, built to scale</p>
+          </div>
           <form
             className="border-t border-line"
             onSubmit={(e) => {
@@ -92,11 +96,11 @@ export function Footer() {
 
       <div className="relative border-t border-line px-6 py-10 md:px-14 md:py-14">
         <Frame />
-        <TextHoverEffect text="NETSEC" />
+        <TextHoverEffect text="NSI SECURITY" />
       </div>
 
       <div className="flex flex-col items-start justify-between gap-3 border-t border-line px-5 py-4 sm:flex-row sm:items-center md:px-6">
-        <Label className="text-mute">© 2026 NetSec Infotech. All rights reserved.</Label>
+        <Label className="text-mute">© 2026 NSI Security. All rights reserved.</Label>
         <div className="flex gap-6">
           <a href="#top" onClick={go("#top")} className="label link-line">
             Back to top ↑

@@ -8,10 +8,10 @@ import { getLenis } from "@/lib/scroll";
 import { prefersReducedMotion } from "@/lib/utils";
 import { IsoRacks } from "../drawings";
 
-export const PRELOADER_DONE = "netsec:preloader-done";
+export const PRELOADER_DONE = "nsi:preloader-done";
 
 function finish() {
-  (window as unknown as { __netsecReady?: boolean }).__netsecReady = true;
+  (window as unknown as { __nsiReady?: boolean }).__nsiReady = true;
   window.dispatchEvent(new Event(PRELOADER_DONE));
 }
 
@@ -86,10 +86,10 @@ export function Preloader() {
               <span className="block">Engineered</span>
             </span>
             <span className="block overflow-hidden">
-              <span className="block">by NetSec</span>
+              <span className="block">by NSI</span>
             </span>
             <span className="block overflow-hidden">
-              <span className="block">Infotech</span>
+              <span className="block">Security</span>
             </span>
           </p>
         </div>
@@ -97,7 +97,7 @@ export function Preloader() {
         <div className="absolute bottom-6 right-5 hidden gap-12 md:right-8 md:flex">
           <div className="w-72">
             <p data-spec className="label border-b border-dashed border-line pb-2">
-              Welcome to NetSec Infotech
+              Welcome to NSI Security
             </p>
             {preloader.spec.map(([k, v]) => (
               <div data-spec key={k} className="label mt-2 grid grid-cols-[80px_1fr] normal-case">

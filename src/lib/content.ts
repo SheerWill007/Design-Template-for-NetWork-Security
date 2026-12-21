@@ -2,7 +2,7 @@
 // Text is carried over from the current netsecinfotech.com site.
 
 export const site = {
-  name: "NetSec Infotech",
+  name: "NSI Security",
   email: "connect@netsecinfotech.com",
   phones: [
     { label: "India", display: "+91 81282 51172", href: "tel:+918128251172" },
@@ -21,7 +21,7 @@ export const navLinks = [
 
 export const about = {
   statement:
-    "NetSec Infotech is a specialized technology consultancy delivering high-availability networking, creative UI/UX & marketing design, and robust full-stack software. We build resilient digital foundations and engaging visual experiences that drive sustainable business growth.",
+    "NSI Security is a specialized technology consultancy delivering high-availability networking, creative UI/UX & marketing design, and robust full-stack software. We build resilient digital foundations and engaging visual experiences that drive sustainable business growth.",
   points: [
     "Certified network engineers & infrastructure architects (CCNA, CCNP, CISSP)",
     "Intuitive UI/UX, dashboards & high-impact marketing graphics",
@@ -152,14 +152,14 @@ export const team = [
 export const testimonials = [
   {
     quote:
-      "NetSec Infotech revamped our entire multi-branch network and introduced zero-trust segmentation. We haven't had a single second of downtime, and our security compliance audit was cleared with zero deficiencies.",
+      "NSI Security revamped our entire multi-branch network and introduced zero-trust segmentation. We haven't had a single second of downtime, and our security compliance audit was cleared with zero deficiencies.",
     name: "Alexander Hayes",
     role: "VP of Technology, FinCore Solutions",
     initials: "AH",
   },
   {
     quote:
-      "Their 24/7 SOC team detected and neutralized a credential-stuffing wave before it could touch our customer data. The peace of mind NetSec Infotech provides our team is unmatched.",
+      "Their 24/7 SOC team detected and neutralized a credential-stuffing wave before it could touch our customer data. The peace of mind NSI Security provides our team is unmatched.",
     name: "Sarah Jenkins",
     role: "Chief Information Officer, OmniHealth",
     initials: "SJ",

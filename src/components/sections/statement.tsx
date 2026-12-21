@@ -75,14 +75,14 @@ export function Statement() {
   return (
     <section id="about" ref={root} className="grid border-b border-line md:grid-cols-2">
       <div data-art className="relative h-[60svh] min-h-[420px] overflow-hidden border-b border-line p-8 md:h-auto md:min-h-[640px] md:border-b-0 md:border-r">
-        <Label className="absolute left-6 top-6 text-mute">Get to know NetSec</Label>
+        <Label className="absolute left-6 top-6 text-mute">Get to know NSI Security</Label>
         <TowerDrawing />
       </div>
       <div className="flex flex-col">
         <div className="flex flex-1 flex-col justify-center gap-10 px-5 py-14 md:px-12 lg:px-20">
           <TextReveal
             as="h2"
-            text="Your network should never be the reason business slows down. NetSec engineers the infrastructure, interfaces and software, so you can stay focused on growth,"
+            text="Your network should never be the reason business slows down. NSI Security engineers the infrastructure, interfaces and software, so you can stay focused on growth,"
             muted="not downtime."
             className="display text-3xl leading-[1.02] md:text-[2.6rem]"
           />

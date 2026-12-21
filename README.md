@@ -1,4 +1,4 @@
-# NetSec Infotech website
+# NSI Security website
 
 Next.js 16 · Tailwind CSS 4 · GSAP (ScrollTrigger, SplitText) · Lenis · Motion
 
@@ -17,7 +17,8 @@ npm run build
 | Page section order | `src/app/page.tsx` |
 | Sections | `src/components/sections/*` |
 | Line drawings (racks, icons, wireframes) | `src/components/drawings.tsx` |
-| Logo (placeholder) | `src/components/logo.tsx` |
+| Logo component | `src/components/logo.tsx` |
+| Logo files (dark and light, mark and full logo) | `public/brand/*` |
 
 ## Motion
 
@@ -31,7 +32,6 @@ npm run build
 
 ## To do before launch
 
-- Replace the placeholder logo with the real one.
 - The contact form opens the visitor's email app (`mailto:`); hook it to a form backend if preferred.
 - Newsletter form and insight cards are not wired to anything yet.
 - Review the new marketing copy in `content.ts` (problems, story steps, preloader).

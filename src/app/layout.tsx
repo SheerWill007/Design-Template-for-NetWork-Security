@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "NetSec Infotech | Networking, Design & Development",
+  title: "NSI Security | Networking, Design & Development",
   description:
-    "NetSec Infotech delivers enterprise-grade networking infrastructure, UI/UX & creative design, and bespoke software, built to secure, scale and elevate your enterprise.",
+    "NSI Security delivers enterprise-grade networking infrastructure, UI/UX & creative design, and bespoke software, built to secure, scale and elevate your enterprise.",
 };
 
 export const viewport: Viewport = {

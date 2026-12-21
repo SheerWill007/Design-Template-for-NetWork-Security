@@ -56,7 +56,7 @@ export function Hero() {
       });
 
       const play = () => tl.play();
-      if ((window as unknown as { __netsecReady?: boolean }).__netsecReady) play();
+      if ((window as unknown as { __nsiReady?: boolean }).__nsiReady) play();
       else window.addEventListener(PRELOADER_DONE, play, { once: true });
 
       return () => {
@@ -97,7 +97,7 @@ export function Hero() {
         <div className="grid grid-rows-[1fr_auto] border-t border-line md:border-t-0 md:border-l">
           <div className="grid grid-cols-[1fr_auto]">
             <p data-hero-fade className="px-5 py-5 text-[15px] leading-snug text-ink-soft md:px-6">
-              NetSec Infotech delivers enterprise-grade networking infrastructure, high-impact UI/UX &amp; creative
+              NSI Security delivers enterprise-grade networking infrastructure, high-impact UI/UX &amp; creative
               design, and bespoke software, built to secure, scale and elevate your enterprise.
             </p>
             <a

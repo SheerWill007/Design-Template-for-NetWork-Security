@@ -12,12 +12,12 @@ export function TextHoverEffect({ text }: { text: string }) {
   const uid = useId().replace(/:/g, "");
   const [hovered, setHovered] = useState(false);
   const cx = useSpring(500, { stiffness: 120, damping: 18 });
-  const cy = useSpring(100, { stiffness: 120, damping: 18 });
+  const cy = useSpring(70, { stiffness: 120, damping: 18 });
   const r = useSpring(0, { stiffness: 140, damping: 20 });
-  const [dot, setDot] = useState({ x: 500, y: 100 });
+  const [dot, setDot] = useState({ x: 500, y: 70 });
 
   useEffect(() => {
-    r.set(hovered ? 120 : 0);
+    r.set(hovered ? 100 : 0);
   }, [hovered, r]);
 
   const onMove = (e: React.MouseEvent) => {
@@ -25,7 +25,7 @@ export function TextHoverEffect({ text }: { text: string }) {
     if (!svg) return;
     const rect = svg.getBoundingClientRect();
     const x = ((e.clientX - rect.left) / rect.width) * 1000;
-    const y = ((e.clientY - rect.top) / rect.height) * 200;
+    const y = ((e.clientY - rect.top) / rect.height) * 140;
     cx.set(x);
     cy.set(y);
     setDot({ x, y });
@@ -33,18 +33,17 @@ export function TextHoverEffect({ text }: { text: string }) {
 
   const textProps = {
     x: "50%",
-    y: "54%",
+    y: 126,
     textAnchor: "middle" as const,
-    dominantBaseline: "middle" as const,
-    fontSize: 236,
+    fontSize: 156,
     fontWeight: 700,
-    letterSpacing: "-6",
+    letterSpacing: "-4",
   };
 
   return (
     <svg
       ref={svgRef}
-      viewBox="0 0 1000 200"
+      viewBox="0 0 1000 140"
       width="100%"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
@@ -61,11 +60,11 @@ export function TextHoverEffect({ text }: { text: string }) {
 
       {/* guide lines */}
       <g className="stroke-ink/25" strokeWidth={0.6}>
-        {[30, 100, 172].map((y) => (
+        {[13, 70, 126].map((y) => (
           <line key={y} x1="0" y1={y} x2="1000" y2={y} strokeDasharray="5 6" />
         ))}
         {Array.from({ length: 21 }, (_, i) => (
-          <line key={i} x1={i * 50} y1="20" x2={i * 50} y2="40" />
+          <line key={i} x1={i * 50} y1="6" x2={i * 50} y2="20" />
         ))}
       </g>
 
@@ -89,7 +88,7 @@ export function TextHoverEffect({ text }: { text: string }) {
 
       {hovered && (
         <g pointerEvents="none">
-          <line x1={dot.x} y1="0" x2={dot.x} y2="200" className="stroke-signal/50" strokeWidth={0.6} />
+          <line x1={dot.x} y1="0" x2={dot.x} y2="140" className="stroke-signal/50" strokeWidth={0.6} />
           <rect x={dot.x - 5} y={dot.y - 5} width="10" height="10" className="fill-signal" />
         </g>
       )}

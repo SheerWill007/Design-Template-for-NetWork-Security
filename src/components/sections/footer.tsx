@@ -99,9 +99,15 @@ export function Footer() {
         <TextHoverEffect text="NSI SECURITY" />
       </div>
 
-      <div className="flex flex-col items-start justify-between gap-3 border-t border-line px-5 py-4 sm:flex-row sm:items-center md:px-6">
+      <div className="grid gap-3 border-t border-line px-5 py-4 md:px-6 lg:grid-cols-[1fr_auto_1fr] lg:items-center">
         <Label className="text-mute">© 2026 NSI Security. All rights reserved.</Label>
-        <div className="flex gap-6">
+        <Label className="text-mute">
+          Designed and developed by{" "}
+          <a href="https://willx.tech" target="_blank" rel="noopener" className="link-line text-ink transition-colors hover:text-signal">
+            willx.tech
+          </a>
+        </Label>
+        <div className="lg:text-right">
           <a href="#top" onClick={go("#top")} className="label link-line">
             Back to top ↑
           </a>

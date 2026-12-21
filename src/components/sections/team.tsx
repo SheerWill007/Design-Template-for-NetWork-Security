@@ -24,7 +24,7 @@ export function Team() {
           >
             <div className="flex items-center justify-between px-5 pt-5 md:px-6">
               <Label className="text-mute">[{String(i + 1).padStart(2, "0")}]</Label>
-              <Label className="text-mute transition-colors group-hover:text-signal">NetSec / Leadership</Label>
+              <Label className="text-mute transition-colors group-hover:text-signal">NSI Security / Leadership</Label>
             </div>
             <TiltCard max={10} className="px-5 md:px-6">
               <div className="blueprint-grid mt-4 grid h-64 place-items-center border border-line transition-colors duration-500 group-hover:bg-paper-2/70">

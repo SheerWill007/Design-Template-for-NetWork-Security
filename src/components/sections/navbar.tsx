@@ -45,7 +45,7 @@ export function Navbar() {
     <>
       <header className="fixed inset-x-1.5 top-1.5 z-50 md:inset-x-2 md:top-2">
         <nav className="flex h-14 items-stretch border border-line bg-paper/90 backdrop-blur-md">
-          <a href="#top" onClick={go("#top")} aria-label="NetSec Infotech home" className="flex items-center px-4 md:px-5">
+          <a href="#top" onClick={go("#top")} aria-label="NSI Security home" className="flex items-center px-4 md:px-5">
             <Logo />
           </a>
 

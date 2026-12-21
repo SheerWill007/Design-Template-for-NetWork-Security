@@ -29,7 +29,7 @@ export function WhyUs() {
   return (
     <section ref={root} className="border-b border-line">
       <SectionHead
-        kicker="Why NetSec"
+        kicker="Why NSI Security"
         title={
           <>
             Enterprise reliability, <span className="text-ghost">proven security</span>

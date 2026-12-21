@@ -1,16 +1,30 @@
 import { cn } from "@/lib/utils";
 
-/** Placeholder isometric wordmark. Swap for the real logo file in /public when available. */
+/** Lion-and-key mark. Drawn as a mask, so it takes the current text colour. */
+export function LogoMark({ className }: { className?: string }) {
+  return (
+    <span
+      aria-hidden
+      className={cn(
+        "inline-block aspect-[290/286] shrink-0 bg-current [mask:url(/brand/nsi-mark.svg)_center/contain_no-repeat]",
+        className,
+      )}
+    />
+  );
+}
+
+/** Mark + company name. Standalone versions of the full logo are in /public/brand. */
 export function Logo({ className }: { className?: string }) {
   return (
-    <span className={cn("inline-flex items-center gap-2.5", className)}>
-      <svg viewBox="0 0 32 32" className="size-7" fill="none" aria-hidden>
-        <path d="M16 3 28 10v12l-12 7-12-7V10Z" className="fill-paper stroke-ink" strokeWidth="1.6" strokeLinejoin="round" />
-        <path d="M4 10l12 7 12-7M16 17v12" className="stroke-ink" strokeWidth="1.6" strokeLinejoin="round" />
-        <path d="M16 17 28 10v12l-12 7Z" className="fill-ink" />
-        <rect x="19.5" y="16.5" width="3.2" height="3.2" className="fill-signal" />
-      </svg>
-      <span className="display text-[17px] leading-none tracking-[-0.04em]">NetSec Infotech</span>
+    <span className={cn("inline-flex items-center gap-3", className)}>
+      <LogoMark className="w-10" />
+      <span className="flex flex-col gap-[5px]">
+        <span className="display whitespace-nowrap text-[18px] leading-none tracking-[-0.03em]">NSI Security</span>
+        <span className="flex items-center gap-1.5 whitespace-nowrap font-mono text-[8.5px] uppercase leading-none tracking-[0.13em]">
+          <span className="size-[5px] bg-signal" />
+          Global Pvt Ltd
+        </span>
+      </span>
     </span>
   );
 }

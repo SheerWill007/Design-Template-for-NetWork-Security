@@ -30,7 +30,7 @@ function NetworkPanel() {
         className="absolute bottom-3 right-3 w-52 border border-ink bg-paper shadow-[4px_4px_0_0_#262624] md:bottom-5 md:right-5 md:w-60"
       >
         <div className="flex items-center justify-between bg-ink px-2.5 py-1.5">
-          <span className="font-mono text-[9px] uppercase text-paper">NetSec SOC</span>
+          <span className="font-mono text-[9px] uppercase text-paper">NSI SOC</span>
           <span className="size-1.5 animate-pulse rounded-full bg-signal" />
         </div>
         <div className="p-2.5">

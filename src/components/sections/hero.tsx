@@ -68,9 +68,9 @@ export function Hero() {
   );
 
   return (
-    <section id="top" ref={root} className="border-b border-line pt-14">
+    <section id="top" ref={root} className="border-b border-line pt-[72px]">
       {/* drawing sheet */}
-      <div className="relative h-[52svh] min-h-[340px] overflow-hidden border-b border-line md:h-[calc(100svh-15.5rem)] md:min-h-[420px]">
+      <div className="relative h-[52svh] min-h-[340px] overflow-hidden border-b border-line md:h-[calc(100svh-16.5rem)] md:min-h-[420px]">
         <Frame />
         <div className="absolute inset-x-6 inset-y-8 md:inset-x-[22%] md:inset-y-6">
           <TiltCard max={5} className="h-full">
@@ -104,7 +104,7 @@ export function Hero() {
               href="#services"
               onClick={(e) => {
                 e.preventDefault();
-                scrollToTarget("#services", -56);
+                scrollToTarget("#services", -72);
               }}
               className="group relative flex w-32 flex-col justify-between overflow-hidden border-l border-line p-3 md:w-40"
             >

@@ -55,7 +55,7 @@ export function Navbar() {
                 <a
                   href={l.href}
                   onClick={go(l.href)}
-                  className="group relative flex h-full w-36 items-start overflow-hidden px-3 pt-2.5 transition-colors duration-300 hover:bg-ink lg:w-40"
+                  className="group relative flex h-full w-24 items-start overflow-hidden px-3 pt-2.5 transition-colors duration-300 hover:bg-ink lg:w-36 xl:w-40"
                 >
                   <span className="label transition-colors duration-300 group-hover:text-paper">{l.label}</span>
                   <span className="absolute bottom-1.5 right-1.5 size-1.5 border-b border-r border-ink-soft transition-colors group-hover:border-paper" />
@@ -66,7 +66,7 @@ export function Navbar() {
           <a
             href="#contact"
             onClick={go("#contact")}
-            className="group relative hidden w-40 flex-col justify-between overflow-hidden border-l border-line px-3 py-2.5 md:flex lg:w-44"
+            className="group relative hidden w-32 flex-col justify-between overflow-hidden border-l border-line px-3 py-2.5 md:flex lg:w-40 xl:w-44"
           >
             <span className="absolute inset-0 origin-bottom scale-y-0 bg-signal transition-transform duration-500 ease-[cubic-bezier(.7,0,.2,1)] group-hover:scale-y-100" />
             <span className="label relative text-signal transition-colors group-hover:text-white">Contact us</span>

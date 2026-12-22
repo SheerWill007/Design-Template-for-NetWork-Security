@@ -18,7 +18,7 @@ npm run build
 | Sections | `src/components/sections/*` |
 | Line drawings (racks, icons, wireframes) | `src/components/drawings.tsx` |
 | Logo component | `src/components/logo.tsx` |
-| Logo files (dark and light, mark and full logo) | `public/brand/*` |
+| Logo files (NSI lettermark, globe version, light and dark) | `public/brand/*` |
 
 ## Motion
 

@@ -38,13 +38,13 @@ export function Navbar() {
     e.preventDefault();
     const wasOpen = open;
     setOpen(false);
-    setTimeout(() => scrollToTarget(href, -56), wasOpen ? 450 : 0);
+    setTimeout(() => scrollToTarget(href, -72), wasOpen ? 450 : 0);
   };
 
   return (
     <>
       <header className="fixed inset-x-1.5 top-1.5 z-50 md:inset-x-2 md:top-2">
-        <nav className="flex h-14 items-stretch border border-line bg-paper/90 backdrop-blur-md">
+        <nav className="flex h-[72px] items-stretch border border-line bg-paper/90 backdrop-blur-md">
           <a href="#top" onClick={go("#top")} aria-label="NSI Security home" className="flex items-center px-4 md:px-5">
             <Logo />
           </a>
@@ -87,7 +87,7 @@ export function Navbar() {
 
       <div
         ref={menu}
-        className="fixed inset-x-1.5 bottom-1.5 top-[4.1rem] z-40 hidden flex-col justify-between border border-t-0 border-line bg-paper md:hidden"
+        className="fixed inset-x-1.5 bottom-1.5 top-[78px] z-40 hidden flex-col justify-between border border-t-0 border-line bg-paper md:hidden"
         style={{ clipPath: "inset(0 0 100% 0)" }}
       >
         <ul>

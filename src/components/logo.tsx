@@ -1,9 +1,9 @@
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 
-/** NSI letters with the lock, for small sizes. */
+/** Small-size logo: NSI and the lock over a coarse ASCII globe. */
 export function LogoMark({ className }: { className?: string }) {
-  return <Image src="/brand/nsi-lettermark.svg" alt="" width={414} height={174} unoptimized loading="eager" className={cn("h-auto", className)} />;
+  return <Image src="/brand/nsi-compact.svg" alt="" width={424} height={408} unoptimized loading="eager" className={cn("h-auto", className)} />;
 }
 
 /** Full logo with the ASCII globe. Use at about 200px wide or more. */
@@ -15,7 +15,7 @@ export function LogoGlobe({ className }: { className?: string }) {
 export function Logo({ className }: { className?: string }) {
   return (
     <span className={cn("inline-flex items-center gap-3", className)}>
-      <LogoMark className="w-[76px]" />
+      <LogoMark className="w-[68px]" />
       <span className="flex h-8 flex-col justify-between">
         <span className="display whitespace-nowrap text-[21px] leading-[0.8] tracking-[-0.03em]">Security</span>
         <span className="whitespace-nowrap font-mono text-[8.5px] uppercase leading-none tracking-[0.14em]">Global Pvt Ltd</span>

@@ -14,7 +14,7 @@ export function Footer() {
   const [subscribed, setSubscribed] = useState(false);
   const go = (href: string) => (e: React.MouseEvent) => {
     e.preventDefault();
-    scrollToTarget(href, -56);
+    scrollToTarget(href, -72);
   };
 
   return (

@@ -68,7 +68,7 @@ export function Navbar() {
             onClick={go("#contact")}
             className="group relative hidden w-32 flex-col justify-between overflow-hidden border-l border-line px-3 py-2.5 md:flex lg:w-40 xl:w-44"
           >
-            <span className="absolute inset-0 origin-bottom scale-y-0 bg-signal transition-transform duration-500 ease-[cubic-bezier(.7,0,.2,1)] group-hover:scale-y-100" />
+            <span className="absolute inset-0 origin-bottom scale-y-0 bg-flow transition-transform duration-500 ease-[cubic-bezier(.7,0,.2,1)] group-hover:scale-y-100" />
             <span className="label relative text-signal transition-colors group-hover:text-white">Contact us</span>
             <ArrowRight className="relative size-3.5 self-end text-signal transition-all duration-500 group-hover:translate-x-0.5 group-hover:text-white" />
           </a>

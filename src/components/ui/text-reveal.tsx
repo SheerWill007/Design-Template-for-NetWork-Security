@@ -28,9 +28,9 @@ export function TextReveal({
       const words = split.words.filter((w) => !(w as HTMLElement).closest("[data-muted]"));
       gsap.fromTo(
         words,
-        { color: "#c9c7c0" },
+        { color: "#b3bbd4" },
         {
-          color: "#262624",
+          color: "#1a2142",
           stagger: 0.1,
           ease: "none",
           scrollTrigger: { trigger: ref.current, start: "top 85%", end: "bottom 55%", scrub: 0.5 },
@@ -47,7 +47,7 @@ export function TextReveal({
       {muted && (
         <>
           {" "}
-          <span data-muted className="text-ghost">
+          <span data-muted className="text-signal">
             {muted}
           </span>
         </>

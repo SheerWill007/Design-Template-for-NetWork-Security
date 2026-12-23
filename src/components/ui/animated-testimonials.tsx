@@ -45,7 +45,7 @@ export function AnimatedTestimonials({ items }: { items: Testimonial[] }) {
                   opacity: on ? 1 : 0.6,
                 }}
                 transition={{ duration: 0.6, ease: "easeInOut" }}
-                className="absolute inset-0 grid place-items-center border border-ink bg-paper shadow-[6px_6px_0_0_#262624]"
+                className="absolute inset-0 grid place-items-center border border-ink bg-paper shadow-[6px_6px_0_0_#1a2142]"
               >
                 <MonogramCube initials={t.initials} className="size-32" />
                 <span className="label absolute left-3 top-3 text-mute">Client / 0{i + 1}</span>
@@ -96,7 +96,7 @@ export function AnimatedTestimonials({ items }: { items: Testimonial[] }) {
           ))}
           <div className="ml-5 flex items-center gap-1.5">
             {items.map((_, i) => (
-              <span key={i} className={`h-1 transition-all duration-500 ${i === active ? "w-8 bg-signal" : "w-3 bg-line"}`} />
+              <span key={i} className={`h-1 transition-all duration-500 ${i === active ? "w-8 bg-flow" : "w-3 bg-line"}`} />
             ))}
           </div>
         </div>

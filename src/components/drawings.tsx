@@ -36,9 +36,9 @@ function BoxFaces({
   const step = units ? h / units : 0;
   return (
     <g>
-      <polygon data-draw pathLength={1} points={poly(pt, left)} className="fill-[#dce3f3]" />
+      <polygon data-draw pathLength={1} points={poly(pt, left)} className="fill-[#e4e1d8]" />
       <polygon data-draw pathLength={1} points={poly(pt, right)} className={accentFace ? "fill-signal/90" : "fill-paper"} />
-      <polygon data-draw pathLength={1} points={poly(pt, top)} className="fill-[#fbfcff]" />
+      <polygon data-draw pathLength={1} points={poly(pt, top)} className="fill-[#f7f5f0]" />
       {Array.from({ length: Math.max(0, units - 1) }, (_, i) => {
         const zz = z + step * (i + 1);
         return (
@@ -260,7 +260,7 @@ export function PosterWire({ className }: { className?: string }) {
         <rect x="270" y="30" width="40" height="40" className="fill-signal stroke-none" />
         <rect x="318" y="30" width="48" height="40" className="fill-ink stroke-none" />
         <text x="270" y="100" className="fill-ink-soft stroke-none font-mono" fontSize="8">
-          #4a57e6 · #1a2142
+          #FF4A1C · #262624
         </text>
         <rect x="256" y="132" width="124" height="112" className="fill-paper" />
         <path d="M270 230 310 150l40 80Z" />
@@ -320,7 +320,7 @@ export function MonogramCube({ initials, className }: { initials: string; classN
         <path d="M80 18 136 46v64l-56 32-56-32V46Z" className="fill-paper" />
         <path d="M24 46l56 30 56-30" />
         <path d="M80 76v66" />
-        <path d="M80 76 136 46v64l-56 32Z" className="fill-[#dce3f3] transition-colors duration-500 group-hover:fill-signal" />
+        <path d="M80 76 136 46v64l-56 32Z" className="fill-[#e4e1d8] transition-colors duration-500 group-hover:fill-signal" />
         <path d="M80 18v58" strokeDasharray="3 3" className="stroke-ink/40" />
       </g>
       <text

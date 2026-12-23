@@ -12,7 +12,7 @@ export function Insights() {
         kicker="Latest insights"
         title={
           <>
-            Perspectives on networking, <span className="text-flow">design &amp; development</span>
+            Perspectives on networking, <span className="text-ghost">design &amp; development</span>
           </>
         }
       />
@@ -37,7 +37,7 @@ export function Insights() {
                 </h3>
                 <div className="flex items-center justify-between">
                   <Label className="text-mute">{post.read}</Label>
-                  <span className="grid size-9 place-items-center border border-line transition-all duration-500 group-hover:border-signal group-hover:bg-flow group-hover:text-white">
+                  <span className="grid size-9 place-items-center border border-line transition-all duration-500 group-hover:border-signal group-hover:bg-signal group-hover:text-white">
                     <ArrowUpRight className="size-4 transition-transform duration-500 group-hover:rotate-45" />
                   </span>
                 </div>

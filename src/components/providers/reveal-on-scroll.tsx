@@ -16,7 +16,7 @@ export function RevealOnScroll() {
           y: 0,
           duration: 1.1,
           ease: "expo.out",
-          stagger: Math.min(0.09, 0.5 / batch.length),
+          stagger: 0.09,
           overwrite: true,
         }),
     });

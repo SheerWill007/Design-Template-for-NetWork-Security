@@ -127,10 +127,10 @@ export function NetworkStory() {
 
       tl.to(q("[data-progress]"), { scaleX: 1, ease: "none", duration: 8 }, 0)
         // statements
-        .to(q("[data-statement='0']"), { color: "#b3bbd4", duration: 0.6 }, 0.2)
+        .to(q("[data-statement='0']"), { color: "#c9c7c0", duration: 0.6 }, 0.2)
         .to(q("[data-statement='0']"), { opacity: 0, y: -40, duration: 0.5 }, 0.8)
         .to(q("[data-statement='1']"), { opacity: 1, y: 0, duration: 0.5 }, 0.9)
-        .to(q("[data-statement='1']"), { color: "#b3bbd4", duration: 0.6 }, 1.6)
+        .to(q("[data-statement='1']"), { color: "#c9c7c0", duration: 0.6 }, 1.6)
         // plan pieces appear scattered, then assemble
         .to(wallEls, { opacity: 1, duration: 0.5, stagger: 0.02 }, 1.9)
         .to(q("[data-statement='1']"), { opacity: 0, duration: 0.6 }, 2.2)
@@ -209,7 +209,7 @@ export function NetworkStory() {
 
             {/* cable runs */}
             {runs.map((d, i) => (
-              <path key={i} data-run d={d} pathLength={1} className="stroke-azure" strokeWidth={1.4} strokeLinejoin="round" />
+              <path key={i} data-run d={d} pathLength={1} className="stroke-signal" strokeWidth={1.4} strokeLinejoin="round" />
             ))}
 
             {/* core rack */}
@@ -230,7 +230,7 @@ export function NetworkStory() {
             {/* threats stopped at the edge */}
             {threats.map((t) => (
               <g key={t.label} data-threat>
-                <rect x={t.x - 9} y={t.y - 9} width="18" height="18" className="fill-violet" />
+                <rect x={t.x - 9} y={t.y - 9} width="18" height="18" className="fill-signal" />
                 <path d={`M${t.x - 4} ${t.y - 4}l8 8M${t.x + 4} ${t.y - 4}l-8 8`} className="stroke-white" strokeWidth={1.6} />
                 <g transform={`translate(${t.x + (t.x > 500 ? -14 : 14)} ${t.y + (t.y < 100 ? -16 : 22)})`}>
                   <rect
@@ -271,8 +271,8 @@ export function NetworkStory() {
           <Label className="text-mute">Legend</Label>
           <span className="label flex items-center gap-2"><span className="size-2.5 border border-ink" /> Core rack</span>
           <span className="label flex items-center gap-2"><span className="size-2.5 rounded-full border border-ink" /> Access point</span>
-          <span className="label flex items-center gap-2"><span className="h-px w-2.5 bg-azure" /> Cable run</span>
-          <span className="label flex items-center gap-2"><span className="size-2.5 bg-violet" /> Threat blocked</span>
+          <span className="label flex items-center gap-2"><span className="h-px w-2.5 bg-signal" /> Cable run</span>
+          <span className="label flex items-center gap-2"><span className="size-2.5 bg-signal" /> Threat blocked</span>
         </div>
       </div>
     </section>

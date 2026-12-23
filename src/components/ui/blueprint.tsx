@@ -62,7 +62,7 @@ export function LineButton({
         onClick={anchor(href)}
         className={cn(
           "group relative inline-flex items-stretch overflow-hidden border font-mono text-[12px] uppercase tracking-[0.06em] transition-colors duration-300",
-          accent ? "border-signal bg-flow text-white" : "border-line bg-paper text-ink",
+          accent ? "border-signal bg-signal text-white" : "border-line bg-paper text-ink",
           className,
         )}
       >

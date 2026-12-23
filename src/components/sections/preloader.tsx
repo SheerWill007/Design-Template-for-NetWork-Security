@@ -77,7 +77,7 @@ export function Preloader() {
           <span data-pct className="label pl-4 text-signal">
             0%
           </span>
-          <span className="ml-3 h-px flex-1 bg-flow" />
+          <span className="ml-3 h-px flex-1 bg-signal" />
         </div>
 
         <div className="absolute bottom-6 left-5 md:left-8">

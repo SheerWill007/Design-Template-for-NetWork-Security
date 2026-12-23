@@ -22,11 +22,11 @@ export function Process() {
       gsap.utils.toArray<HTMLElement>("[data-node]").forEach((n, i) => {
         gsap.fromTo(
           n,
-          { backgroundColor: "#f3f5fa", color: "#1a2142" },
+          { backgroundColor: "#f1efe9", color: "#262624" },
           {
-            backgroundColor: "#4a57e6",
+            backgroundColor: "#ff4a1c",
             color: "#ffffff",
-            borderColor: "#4a57e6",
+            borderColor: "#ff4a1c",
             scrollTrigger: { trigger: steps, start: `top+=${i * 18}% 72%`, toggleActions: "play none none reverse" },
           },
         );
@@ -41,14 +41,14 @@ export function Process() {
         kicker="Our proven process"
         title={
           <>
-            From security audit <span className="text-flow">to continuous defense</span>
+            From security audit <span className="text-ghost">to continuous defense</span>
           </>
         }
         note="A clear, three-stage engagement. You always know what we're doing, why, and what happens next."
       />
       <div data-steps className="relative">
         <div className="absolute left-0 right-0 top-[3.25rem] hidden h-px bg-line md:block">
-          <div data-fill className="h-full origin-left bg-flow" />
+          <div data-fill className="h-full origin-left bg-signal" />
         </div>
         <div className="grid md:grid-cols-3">
           {process.map((p) => (

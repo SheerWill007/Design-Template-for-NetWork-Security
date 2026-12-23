@@ -47,7 +47,7 @@ export function Work() {
               <Label className="text-mute">Projects</Label>
             </div>
             <h2 data-reveal className="display mt-5 text-4xl md:text-[3.6rem]">
-              Built for the teams <span className="text-flow">that run on it</span>
+              Built for the teams <span className="text-ghost">that run on it</span>
             </h2>
           </div>
           <ul className="flex-1">

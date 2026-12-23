@@ -38,13 +38,13 @@ export function Navbar() {
     e.preventDefault();
     const wasOpen = open;
     setOpen(false);
-    setTimeout(() => scrollToTarget(href, -72), wasOpen ? 450 : 0);
+    setTimeout(() => scrollToTarget(href, -56), wasOpen ? 450 : 0);
   };
 
   return (
     <>
       <header className="fixed inset-x-1.5 top-1.5 z-50 md:inset-x-2 md:top-2">
-        <nav className="flex h-[72px] items-stretch border border-line bg-paper/90 backdrop-blur-md">
+        <nav className="flex h-14 items-stretch border border-line bg-paper/90 backdrop-blur-md">
           <a href="#top" onClick={go("#top")} aria-label="NSI Security home" className="flex items-center px-4 md:px-5">
             <Logo />
           </a>
@@ -55,7 +55,7 @@ export function Navbar() {
                 <a
                   href={l.href}
                   onClick={go(l.href)}
-                  className="group relative flex h-full w-24 items-start overflow-hidden px-3 pt-2.5 transition-colors duration-300 hover:bg-ink lg:w-36 xl:w-40"
+                  className="group relative flex h-full w-36 items-start overflow-hidden px-3 pt-2.5 transition-colors duration-300 hover:bg-ink lg:w-40"
                 >
                   <span className="label transition-colors duration-300 group-hover:text-paper">{l.label}</span>
                   <span className="absolute bottom-1.5 right-1.5 size-1.5 border-b border-r border-ink-soft transition-colors group-hover:border-paper" />
@@ -66,9 +66,9 @@ export function Navbar() {
           <a
             href="#contact"
             onClick={go("#contact")}
-            className="group relative hidden w-32 flex-col justify-between overflow-hidden border-l border-line px-3 py-2.5 md:flex lg:w-40 xl:w-44"
+            className="group relative hidden w-40 flex-col justify-between overflow-hidden border-l border-line px-3 py-2.5 md:flex lg:w-44"
           >
-            <span className="absolute inset-0 origin-bottom scale-y-0 bg-flow transition-transform duration-500 ease-[cubic-bezier(.7,0,.2,1)] group-hover:scale-y-100" />
+            <span className="absolute inset-0 origin-bottom scale-y-0 bg-signal transition-transform duration-500 ease-[cubic-bezier(.7,0,.2,1)] group-hover:scale-y-100" />
             <span className="label relative text-signal transition-colors group-hover:text-white">Contact us</span>
             <ArrowRight className="relative size-3.5 self-end text-signal transition-all duration-500 group-hover:translate-x-0.5 group-hover:text-white" />
           </a>
@@ -87,7 +87,7 @@ export function Navbar() {
 
       <div
         ref={menu}
-        className="fixed inset-x-1.5 bottom-1.5 top-[78px] z-40 hidden flex-col justify-between border border-t-0 border-line bg-paper md:hidden"
+        className="fixed inset-x-1.5 bottom-1.5 top-[4.1rem] z-40 hidden flex-col justify-between border border-t-0 border-line bg-paper md:hidden"
         style={{ clipPath: "inset(0 0 100% 0)" }}
       >
         <ul>

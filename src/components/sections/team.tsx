@@ -10,7 +10,7 @@ export function Team() {
         kicker="Leadership"
         title={
           <>
-            Meet the people <span className="text-flow">behind the network</span>
+            Meet the people <span className="text-ghost">behind the network</span>
           </>
         }
         note="Backed by a team of 50+ certified engineers, architects and designers."

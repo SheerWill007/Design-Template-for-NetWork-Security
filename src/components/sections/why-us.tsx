@@ -32,7 +32,7 @@ export function WhyUs() {
         kicker="Why NSI Security"
         title={
           <>
-            Enterprise reliability, <span className="text-flow">proven security</span>
+            Enterprise reliability, <span className="text-ghost">proven security</span>
           </>
         }
       />
@@ -44,11 +44,11 @@ export function WhyUs() {
             className="group relative border-b border-line px-5 py-8 md:px-8 md:py-10 [&:nth-child(odd)]:border-r lg:border-r lg:last:border-r-0"
           >
             <Label className="text-mute">[{String(i + 1).padStart(2, "0")}]</Label>
-            <p className="display text-flow mt-8 w-fit whitespace-nowrap text-[2.5rem] normal-case tabular-nums sm:text-6xl lg:text-5xl xl:text-6xl">
+            <p className="display mt-8 text-5xl normal-case tabular-nums md:text-7xl">
               <NumberTicker value={s.value} decimals={s.decimals} prefix={s.prefix} suffix={s.suffix} />
             </p>
             <p className="label mt-3">{s.label}</p>
-            <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-flow transition-all duration-700 group-hover:w-full" />
+            <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-signal transition-all duration-700 group-hover:w-full" />
           </div>
         ))}
       </div>
@@ -64,7 +64,7 @@ export function WhyUs() {
               <span
                 key={i}
                 data-bar
-                className={i === 61 ? "h-[55%] flex-1 bg-flow" : "h-full flex-1 bg-ink/85"}
+                className={i === 61 ? "h-[55%] flex-1 bg-signal" : "h-full flex-1 bg-ink/85"}
                 title={i === 61 ? "Planned maintenance window" : undefined}
               />
             ))}
@@ -81,7 +81,7 @@ export function WhyUs() {
         <ul>
           {whyUs.map((w, i) => (
             <li key={w.title} className="group relative overflow-hidden border-b border-line last:border-b-0">
-              <span className="absolute inset-0 origin-left scale-x-0 bg-flow transition-transform duration-700 ease-[cubic-bezier(.7,0,.2,1)] group-hover:scale-x-100" />
+              <span className="absolute inset-0 origin-left scale-x-0 bg-signal transition-transform duration-700 ease-[cubic-bezier(.7,0,.2,1)] group-hover:scale-x-100" />
               <div className="relative grid grid-cols-[3rem_1fr] items-baseline gap-x-4 px-5 py-5 md:grid-cols-[3rem_10rem_1fr] md:px-8">
                 <Label className="text-mute transition-colors group-hover:text-white/70">0{i + 1}</Label>
                 <span className="display text-xl transition-colors group-hover:text-white md:text-2xl">{w.kicker}</span>

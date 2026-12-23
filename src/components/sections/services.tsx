@@ -27,11 +27,11 @@ function NetworkPanel() {
       </svg>
       <div
         data-alert
-        className="absolute bottom-3 right-3 w-52 border border-ink bg-paper shadow-[4px_4px_0_0_#262624] md:bottom-5 md:right-5 md:w-60"
+        className="absolute bottom-3 right-3 w-52 border border-ink bg-paper shadow-[4px_4px_0_0_#1a2142] md:bottom-5 md:right-5 md:w-60"
       >
         <div className="flex items-center justify-between bg-ink px-2.5 py-1.5">
           <span className="font-mono text-[9px] uppercase text-paper">NSI SOC</span>
-          <span className="size-1.5 animate-pulse rounded-full bg-signal" />
+          <span className="size-1.5 animate-pulse rounded-full bg-flow" />
         </div>
         <div className="p-2.5">
           <p className="font-mono text-[9px] uppercase text-signal">Alert #01</p>
@@ -85,7 +85,7 @@ export function Services() {
         kicker="Our core services"
         title={
           <>
-            Networking, design &amp; development <span className="text-ghost">under one roof</span>
+            Networking, design &amp; development <span className="text-flow">under one roof</span>
           </>
         }
         note="Three disciplines, one accountable team. Your infrastructure, interfaces and software are designed to work together from day one."
@@ -117,7 +117,7 @@ export function Services() {
                 <ul className="mt-6">
                   {s.items.map((it) => (
                     <li key={it} className="label flex items-center gap-3 border-t border-dashed border-line py-2.5 last:border-b">
-                      <span className="size-1.5 bg-signal" />
+                      <span className="size-1.5 bg-flow" />
                       {it}
                     </li>
                   ))}
@@ -141,7 +141,7 @@ export function Services() {
             className="group relative flex items-center gap-6 overflow-hidden border-line px-5 py-8 md:px-8 [&:first-child]:border-b md:[&:first-child]:border-b-0 md:[&:first-child]:border-r"
           >
             <span className="absolute inset-0 origin-left scale-x-0 bg-ink transition-transform duration-700 ease-[cubic-bezier(.7,0,.2,1)] group-hover:scale-x-100" />
-            <span className="relative grid size-14 shrink-0 place-items-center border border-line transition-colors duration-500 group-hover:border-signal group-hover:bg-signal">
+            <span className="relative grid size-14 shrink-0 place-items-center border border-line transition-colors duration-500 group-hover:border-signal group-hover:bg-flow">
               <s.icon className="size-6 transition-colors duration-500 group-hover:text-white" strokeWidth={1.4} />
             </span>
             <div className="relative">

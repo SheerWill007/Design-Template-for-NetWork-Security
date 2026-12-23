@@ -16,10 +16,17 @@ function TowerDrawing() {
     <svg viewBox="0 0 400 520" className="h-full w-full" fill="none" aria-hidden>
       <g className="stroke-ink" strokeWidth={0.8}>
         {/* orange sun behind */}
-        <circle data-sun cx="250" cy="120" r="62" className="fill-signal stroke-none" />
+        <defs>
+          <linearGradient id="sun-flow" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#26aae1" />
+            <stop offset="0.5" stopColor="#2f63e6" />
+            <stop offset="1" stopColor="#6d4be6" />
+          </linearGradient>
+        </defs>
+        <circle data-sun cx="250" cy="120" r="62" fill="url(#sun-flow)" className="stroke-none" />
         <path data-draw pathLength={1} d="M140 90 220 60l80 30v400l-80 22-80-22Z" className="fill-paper" />
         <path data-draw pathLength={1} d="M220 60v452M140 90l80 22 80-22" />
-        <path data-draw pathLength={1} d="M220 112 300 90v400l-80 22Z" className="fill-[#e4e1d8]" />
+        <path data-draw pathLength={1} d="M220 112 300 90v400l-80 22Z" className="fill-[#dce3f3]" />
         {Array.from({ length: floors }, (_, i) => {
           const y = 112 + i * 24;
           return (

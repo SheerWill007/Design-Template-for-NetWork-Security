@@ -5,7 +5,7 @@ import { useState } from "react";
 import { navLinks, site } from "@/lib/content";
 import { scrollToTarget } from "@/lib/scroll";
 import { Frame, Label } from "../ui/blueprint";
-import { LogoGlobe } from "../logo";
+import { LogoFull } from "../logo";
 import { TextHoverEffect } from "../ui/text-hover-effect";
 
 const serviceLinks = ["Networking solutions", "UI/UX design", "Software development", "Cloud & DevOps", "24/7 managed IT"];
@@ -22,7 +22,7 @@ export function Footer() {
       <div className="grid md:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div className="flex flex-col justify-between border-b border-line md:border-b-0 md:border-r">
           <div className="px-5 py-8 md:px-6">
-            <LogoGlobe className="-ml-2 h-auto w-full max-w-72" />
+            <LogoFull className="w-full max-w-72" />
             <p className="display mt-8 text-3xl md:text-4xl">Networking, design &amp; development, built to scale</p>
           </div>
           <form

@@ -53,7 +53,7 @@ export function Problems() {
                 <h3 className="display text-2xl">{p.title}</h3>
                 <p className="text-[14px] leading-snug text-ink-soft">{p.body}</p>
               </div>
-              <span className="absolute left-0 top-0 h-[3px] w-0 bg-signal transition-all duration-700 ease-[cubic-bezier(.7,0,.2,1)] group-hover:w-full" />
+              <span className="absolute left-0 top-0 h-[3px] w-0 bg-flow transition-all duration-700 ease-[cubic-bezier(.7,0,.2,1)] group-hover:w-full" />
             </article>
           );
         })}

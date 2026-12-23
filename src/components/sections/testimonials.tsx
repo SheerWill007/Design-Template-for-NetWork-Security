@@ -9,7 +9,7 @@ export function Testimonials() {
         kicker="Client testimonials"
         title={
           <>
-            What enterprise leaders <span className="text-ghost">say about us</span>
+            What enterprise leaders <span className="text-flow">say about us</span>
           </>
         }
       />
